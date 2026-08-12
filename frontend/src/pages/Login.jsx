@@ -121,7 +121,7 @@ export const Login = () => {
               name="password"
               value={formData.password}
               onChange={handleInputChange}
-              placeholder="••••••••"
+              placeholder="••••••••••"
               required
             />
           </div>
@@ -136,7 +136,7 @@ export const Login = () => {
                 name="confirmPassword"
                 value={formData.confirmPassword}
                 onChange={handleInputChange}
-                placeholder="••••••••"
+                placeholder="••••••••••"
                 required
               />
             </div>
